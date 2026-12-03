@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_natives_only",
+  "source_file": "Traits_NativesOnly.sas",
+  "source_blob_sha": "222cbdf9e006b0cd754e469e454aed0160636674",
+  "source_commit": "1093067b89453f9e071e5ad1b6a176fd2e28d02b",
+  "notes": "Natives-only data step, species means, correlations and the three mixed models by functional group; PROC steps that run unmodified, kept in the original order; obs capped at 100 by autoexec"
+}

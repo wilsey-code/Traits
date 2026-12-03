@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_species_means",
+  "source_file": "Traits_SpeciesFinal.sas",
+  "source_blob_sha": "76606c448565681bce3eabeefcd4f29f77f1dc95",
+  "source_commit": "1093067b89453f9e071e5ad1b6a176fd2e28d02b",
+  "notes": "Species-level means (PROC MEANS by species), PROC PLOT and PROC CORR of SLA, LDMC and height; PROC steps that run unmodified, kept in the original order; obs capped at 100 by autoexec"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_native_vs_exotic",
+  "source_file": "Traits_NativevsExotic.sas",
+  "source_blob_sha": "4e20f1e4f8900c61f13b04759971fdead1434065",
+  "source_commit": "1093067b89453f9e071e5ad1b6a176fd2e28d02b",
+  "notes": "Native vs exotic data step, species means, correlations and the three mixed models with group*native; PROC steps that run unmodified, kept in the original order; obs capped at 100 by autoexec"
+}

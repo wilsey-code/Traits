@@ -1,0 +1,600 @@
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     1
+
+                                   Species
+ Obs   Group      Native    Leaf   Full       Species     Area      Wet      Dry    Plant   Height     LDMC      SLA
+
+   1   Forb       Natives      1   Commandr   ComUmb      0.623   0.0152   0.0043      1     15.0    0.28289   144.884
+   2   Forb       Natives      2   Commandr   ComUmb      0.846   0.0211   0.0063      1     15.0    0.29858   134.286
+   3   Forb       Natives      3   Commandr   ComUmb      1.117   0.0244   0.0071      2     20.0    0.29098   157.324
+   4   Forb       Natives      4   Commandr   ComUmb      1.018   0.0256   0.0064      2     20.0    0.25000   159.063
+   5   Forb       Natives      5   Commandr   ComUmb      0.738   0.0156   0.0045      3     17.0    0.28846   164.000
+   6   Forb       Natives      6   Commandr   ComUmb      0.706   0.0155   0.0044      3     17.0    0.28387   160.455
+   7   Forb       Natives      7   Lithospe   LitCan      2.189   0.0609   0.0119      4     29.0    0.19540   183.950
+   8   Forb       Natives      8   Lithospe   LitCan      1.823   0.0527   0.0102      4     29.0    0.19355   178.725
+   9   Forb       Natives      9   Lithospe   LitCan      2.337   0.0532   0.0109      5     26.0    0.20489   214.404
+  10   Forb       Natives     10   Lithospe   LitCan      2.241   0.0521   0.0102      5     26.0    0.19578   219.706
+  11   Forb       Natives     11   Lithospe   LitCan      2.858   0.0678   0.0135      6     28.0    0.19912   211.704
+  12   Forb       Natives     12   Lithospe   LitCan      2.244   0.0547   0.0112      6     28.0    0.20475   200.357
+  13   Forb       Natives     13   Viola_pr   VioPra      4.135   0.1260   0.0183      7      5.0    0.14524   225.956
+  14   Forb       Natives     14   Viola_pr   VioPra     13.478   0.4246   0.0550      7      5.0    0.12953   245.055
+  15   Forb       Natives     15   Viola_pr   VioPra      7.821   0.2109   0.0289      8      7.0    0.13703   270.623
+  16   Forb       Natives     16   Viola_pr   VioPra      3.700   0.1102   0.0163      8      7.0    0.14791   226.994
+  17   Forb       Natives     17   Viola_pr   VioPra      8.969   0.2515   0.0339      9      8.0    0.13479   264.572
+  18   Forb       Natives     18   Viola_pr   VioPra     11.315   0.3524   0.0516      9      8.0    0.14642   219.283
+  19   Forb       Natives     19   Tradesca   TraBra     23.066   1.0650   0.1195     10     30.0    0.11221   193.021
+  20   Forb       Natives     20   Tradesca   TraBra     23.816   1.0045   0.1055     10     30.0    0.10503   225.744
+  21   Forb       Natives     21   Tradesca   TraBra     14.640   0.7435   0.0704     11     32.0    0.09469   207.955
+  22   Forb       Natives     22   Tradesca   TraBra     15.820   0.7757   0.0854     11     32.0    0.11009   185.246
+  23   Forb       Natives     23   Tradesca   TraBra     11.940   0.4587   0.0498     12     38.0    0.10857   239.759
+  24   Forb       Natives     24   Tradesca   TraBra     11.110   0.5730   0.0579     12     38.0    0.10105   191.883
+  25   Forb       Natives     25   Zizia_au   ZizAur    135.415   4.9383   0.9714     13     40.0    0.19671   139.402
+  26   Forb       Natives     26   Zizia_au   ZizAur    121.541   3.9853   0.7223     13     40.0    0.18124   168.269
+  27   Forb       Natives     27   Zizia_au   ZizAur     64.705   1.8920   0.4060     14     38.0    0.21459   159.372
+  28   Forb       Natives     28   Zizia_au   ZizAur     90.337   2.7808   0.5589     14     38.0    0.20099   161.634
+  29   Forb       Natives     29   Zizia_au   ZizAur       .       .        .         15     46.0     .           .
+  30   Forb       Natives     30   Zizia_au   ZizAur       .       .        .         15     46.0     .           .
+  31   C3 Grass   Natives     31   Eleochar   ElePal      2.881   0.1008   0.0425     16     34.0    0.42163    67.788
+  32   C3 Grass   Natives     32   Eleochar   ElePal      2.839   0.1203   0.0356     16     34.0    0.29593    79.747
+  33   C3 Grass   Natives     33   Eleochar   ElePal      1.510   0.0474   0.0152     17     26.0    0.32068    99.342
+  34   C3 Grass   Natives     34   Eleochar   ElePal      1.639   0.0619   0.0172     17     26.0    0.27787    95.291
+  35   C3 Grass   Natives     35   Eleochar   ElePal      1.730   0.0841   0.0194     18     22.0    0.23068    89.175
+  36   C3 Grass   Natives     36   Eleochar   ElePal      2.380   0.0697   0.0237     18     22.0    0.34003   100.422
+  37   Forb       Natives     37   Zizia_au   ZizAur     19.245   0.6480   0.1352     19     38.0    0.20864   142.345
+  38   Forb       Natives     38   Zizia_au   ZizAur     26.323   0.7564   0.1838     19     38.0    0.24299   143.215
+  39   Forb       Natives     39   Zizia_au   ZizAur       .       .        .         20     50.0     .           .
+  40   Forb       Natives     40   Zizia_au   ZizAur     52.493   1.1693   0.2632     20     50.0    0.22509   199.441
+  41   Forb       Natives     41   Lithospe   LitCan      2.372   0.0625   0.0128     21     33.0    0.20480   185.313
+  42   Forb       Natives     42   Lithospe   LitCan      3.152   0.0792   0.0177     21     33.0    0.22348   178.079
+  43   Forb       Natives     43   Lithospe   LitCan      1.946   0.0669   0.0144     22     26.0    0.21525   135.139
+  44   Forb       Natives     44   Lithospe   LitCan      1.504   0.0607   0.0117     22     26.0    0.19275   128.547
+  45   Forb       Natives     45   Viola_pr   VioPra      7.720   0.2799   0.0453     23     11.0    0.16184   170.419
+  46   Forb       Natives     46   Viola_pr   VioPra     10.268   0.3692   0.0498     23     11.0    0.13489   206.185
+  47   Forb       Natives     47   Viola_pr   VioPra     10.667   0.3598   0.0504     24     16.0    0.14008   211.647
+  48   Forb       Natives     48   Viola_pr   VioPra     12.329   0.3681   0.0614     24     16.0    0.16680   200.798
+  49   C3 Grass   Natives     51   Carex_sp   CarSp       2.272   0.0526   0.0161     26     27.0    0.30608   141.118
+  50   C3 Grass   Natives     52   Carex_sp   CarSp       3.197   0.0744   0.0256     26     27.0    0.34409   124.883
+  51   C3 Grass   Exotics     53   Phalaris   PhaAru     24.465   0.4570   0.1049     27     63.0    0.22954   233.222
+  52   C3 Grass   Exotics     54   Phalaris   PhaAru     20.112   0.3558   0.0761     27     63.0    0.21388   264.284
+  53   C3 Grass   Exotics     55   Phalaris   PhaAru     27.904   0.4837   0.0983     28     87.0    0.20323   283.866
+  54   C3 Grass   Exotics     56   Phalaris   PhaAru       .       .        .         28     87.0     .           .
+  55   Forb       Exotics     61   Taraxacu   TarOff     10.563   0.2752   0.0344     31     12.0    0.12500   307.064
+  56   Forb       Exotics     62   Taraxacu   TarOff     10.244   0.2579   0.0356     31     12.0    0.13804   287.753
+  57   Forb       Exotics     63   Taraxacu   TarOff       .       .        .         32     17.0     .           .
+  58   Forb       Exotics     64   Taraxacu   TarOff     18.149   0.5817   0.0882     32     17.0    0.15162   205.771
+  59   Forb       Natives     65   Fragaria   FraVir     32.875   0.9130   0.2416     33     11.0    0.26462   136.072
+  60   Forb       Natives     66   Fragaria   FraVir     45.188   1.2962   0.3371     33     11.0    0.26007   134.049
+  61   Forb       Natives     67   Fragaria   FraVir     52.945   1.3291   0.3456     34     17.0    0.26003   153.197
+  62   Forb       Natives     68   Fragaria   FraVir     37.222   0.9404   0.2452     34     17.0    0.26074   151.803
+  63   Forb       Natives     69   Fragaria   FraVir     23.747   0.6969   0.1689     35     18.0    0.24236   140.598
+  64   Forb       Natives     70   Fragaria   FraVir     25.323   0.5838   0.1521     35     18.0    0.26053   166.489
+  65   Forb       Natives     71   Solidago   SolRig     52.496   1.8543   0.3425     36     28.0    0.18471   153.273
+  66   Forb       Natives     72   Solidago   SolRig     45.784   1.7448   0.3273     36     28.0    0.18759   139.884
+  67   Forb       Natives     73   Solidago   SolGig      8.904   0.2002   0.0383     37     54.0    0.19131   232.480
+  68   Forb       Natives     74   Solidago   SolGig      9.551   0.2099   0.0416     37     54.0    0.19819   229.591
+  69   Forb       Natives     75   Solidago   SolGig     10.821   0.2767   0.0564     38     52.0    0.20383   191.862
+  70   Forb       Natives     76   Solidago   SolGig     12.593   0.3357   0.0687     38     52.0    0.20465   183.304
+  71   C3 Grass   Exotics     77   Poa_prat   PoaPra      2.868   0.1255   0.0502     39     30.0    0.40000    57.131
+  72   C3 Grass   Exotics     78   Poa_prat   PoaPra      2.073   0.0860   0.0354     39     30.0    0.41163    58.559
+  73   C3 Grass   Exotics     79   Poa_prat   PoaPra      1.748   0.0554   0.0204     40     35.0    0.36823    85.686
+  74   C3 Grass   Exotics     80   Poa_prat   PoaPra      1.518   0.0398   0.0123     40     35.0    0.30905   123.415
+  75   C3 Grass   Natives     81   Elymus_c   ElyCan     21.944   0.6682   0.2331     41     47.0    0.34885    94.140
+  76   C3 Grass   Natives     82   Elymus_c   ElyCan     13.667   0.4044   0.1395     41     47.0    0.34496    97.971
+  77   Forb       Natives     83   Senecio_   SenPla      1.600   0.0420   0.0059     42     40.0    0.14048   271.186
+  78   Forb       Natives     84   Senecio_   SenPla      2.588   0.0721   0.0141     42     40.0    0.19556   183.546
+  79   Forb       Natives     85   Senecio_   SenPla      2.785   0.0702   0.0123     43     38.0    0.17521   226.423
+  80   Forb       Natives     86   Senecio_   SenPla      1.643   0.0414   0.0049     43     38.0    0.11836   335.306
+  81   Forb       Natives     87   Senecio_   SenPla      2.783   0.0896   0.0129     44     34.0    0.14397   215.736
+  82   Forb       Natives     88   Senecio_   SenPla      1.388   0.0338   0.0039     44     34.0    0.11538   355.897
+  83   Forb       Natives     89   Eryngium   EryYuc     37.165   1.6455   0.2183     45     36.0    0.13266   170.247
+  84   Forb       Natives     90   Eryngium   EryYuc     50.546   2.3123   0.2923     45     36.0    0.12641   172.925
+  85   Forb       Natives     91   Eryngium   EryYuc     48.977   2.2920   0.2887     46     28.0    0.12596   169.647
+  86   Forb       Natives     92   Eryngium   EryYuc     58.788   2.9276   0.3525     46     28.0    0.12041   166.774
+  87   C3 Grass   Natives     97   Carex_sp   CarSp       2.916   0.0681   0.0209     49     24.5    0.30690   139.522
+  88   C3 Grass   Natives     98   Carex_sp   CarSp       1.776   0.0569   0.0169     49     24.5    0.29701   105.089
+  89   Forb       Natives     99   Vicia_am   VicAme     12.867   0.3561   0.0793     50     35.0    0.22269   162.257
+  90   Forb       Natives    100   Vicia_am   VicAme     11.856   0.3031   0.0715     50     35.0    0.23590   165.818
+
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     2
+
+                                                                                        p       p
+   Obs  Group     Native   Species  Plant  _TYPE_  _FREQ_   pArea     pWet     pDry   Plant  Height   pLDMC     pSLA
+
+     1  C3 Grass  Exotics  PhaAru     27      0       2     22.289  0.40640  0.09050    27    63.0   0.22171  248.753
+     2  C3 Grass  Exotics  PhaAru     28      0       2     27.904  0.48370  0.09830    28    87.0   0.20323  283.866
+     3  C3 Grass  Exotics  PoaPra     39      0       2      2.471  0.10575  0.04280    39    30.0   0.40581   57.845
+     4  C3 Grass  Exotics  PoaPra     40      0       2      1.633  0.04760  0.01635    40    35.0   0.33864  104.550
+     5  C3 Grass  Natives  CarSp      26      0       2      2.735  0.06350  0.02085    26    27.0   0.32508  133.000
+     6  C3 Grass  Natives  CarSp      49      0       2      2.346  0.06250  0.01890    49    24.5   0.30196  122.305
+     7  C3 Grass  Natives  ElePal     16      0       2      2.860  0.11055  0.03905    16    34.0   0.35878   73.768
+     8  C3 Grass  Natives  ElePal     17      0       2      1.575  0.05465  0.01620    17    26.0   0.29927   97.316
+     9  C3 Grass  Natives  ElePal     18      0       2      2.055  0.07690  0.02155    18    22.0   0.28535   94.799
+    10  C3 Grass  Natives  ElyCan     41      0       2     17.806  0.53630  0.18630    41    47.0   0.34690   96.056
+    11  Forb      Exotics  TarOff     31      0       2     10.404  0.26655  0.03500    31    12.0   0.13152  297.408
+    12  Forb      Exotics  TarOff     32      0       2     18.149  0.58170  0.08820    32    17.0   0.15162  205.771
+    13  Forb      Natives  ComUmb      1      0       2      0.735  0.01815  0.00530     1    15.0   0.29074  139.585
+    14  Forb      Natives  ComUmb      2      0       2      1.068  0.02500  0.00675     2    20.0   0.27049  158.193
+    15  Forb      Natives  ComUmb      3      0       2      0.722  0.01555  0.00445     3    17.0   0.28617  162.227
+    16  Forb      Natives  EryYuc     45      0       2     43.856  1.97890  0.25530    45    36.0   0.12954  171.586
+    17  Forb      Natives  EryYuc     46      0       2     53.883  2.60980  0.32060    46    28.0   0.12318  168.211
+    18  Forb      Natives  FraVir     33      0       2     39.032  1.10460  0.28935    33    11.0   0.26235  135.061
+    19  Forb      Natives  FraVir     34      0       2     45.084  1.13475  0.29540    34    17.0   0.26038  152.500
+    20  Forb      Natives  FraVir     35      0       2     24.535  0.64035  0.16050    35    18.0   0.25145  153.544
+    21  Forb      Natives  LitCan      4      0       2      2.006  0.05680  0.01105     4    29.0   0.19448  181.338
+    22  Forb      Natives  LitCan      5      0       2      2.289  0.05265  0.01055     5    26.0   0.20033  217.055
+    23  Forb      Natives  LitCan      6      0       2      2.551  0.06125  0.01235     6    28.0   0.20193  206.030
+    24  Forb      Natives  LitCan     21      0       2      2.762  0.07085  0.01525    21    33.0   0.21414  181.696
+    25  Forb      Natives  LitCan     22      0       2      1.725  0.06380  0.01305    22    26.0   0.20400  131.843
+    26  Forb      Natives  SenPla     42      0       2      2.094  0.05705  0.01000    42    40.0   0.16802  227.366
+    27  Forb      Natives  SenPla     43      0       2      2.214  0.05580  0.00860    43    38.0   0.14679  280.864
+    28  Forb      Natives  SenPla     44      0       2      2.086  0.06170  0.00840    44    34.0   0.12968  285.817
+    29  Forb      Natives  SolGig     37      0       2      9.228  0.20505  0.03995    37    54.0   0.19475  231.036
+    30  Forb      Natives  SolGig     38      0       2     11.707  0.30620  0.06255    38    52.0   0.20424  187.583
+    31  Forb      Natives  SolRig     36      0       2     49.140  1.79955  0.33490    36    28.0   0.18615  146.578
+    32  Forb      Natives  TraBra     10      0       2     23.441  1.03475  0.11250    10    30.0   0.10862  209.382
+    33  Forb      Natives  TraBra     11      0       2     15.230  0.75960  0.07790    11    32.0   0.10239  196.600
+    34  Forb      Natives  TraBra     12      0       2     11.525  0.51585  0.05385    12    38.0   0.10481  215.821
+    35  Forb      Natives  VicAme     50      0       2     12.362  0.32960  0.07540    50    35.0   0.22929  164.038
+    36  Forb      Natives  VioPra      7      0       2      8.807  0.27530  0.03665     7     5.0   0.13739  235.505
+    37  Forb      Natives  VioPra      8      0       2      5.761  0.16055  0.02260     8     7.0   0.14247  248.808
+    38  Forb      Natives  VioPra      9      0       2     10.142  0.30195  0.04275     9     8.0   0.14061  241.928
+    39  Forb      Natives  VioPra     23      0       2      8.994  0.32455  0.04755    23    11.0   0.14836  188.302
+    40  Forb      Natives  VioPra     24      0       2     11.498  0.36395  0.05590    24    16.0   0.15344  206.222
+    41  Forb      Natives  ZizAur     13      0       2    128.478  4.46180  0.84685    13    40.0   0.18897  153.836
+    42  Forb      Natives  ZizAur     14      0       2     77.521  2.33640  0.48245    14    38.0   0.20779  160.503
+    43  Forb      Natives  ZizAur     15      0       2       .      .        .         15    46.0    .          .
+    44  Forb      Natives  ZizAur     19      0       2     22.784  0.70220  0.15950    19    38.0   0.22582  142.780
+    45  Forb      Natives  ZizAur     20      0       2     52.493  1.16930  0.26320    20    50.0   0.22509  199.441
+
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     3
+
+         Plot of pSLA*pLDMC.  Legend: A = 1 obs, B = 2 obs, etc.          
+
+300 +     A                                                               
+    |     A            A                                                  
+    |        A                                                            
+    |                                                                     
+250 +       A             A                                               
+    |      AA                                                             
+    |            A   A                                                    
+    | B               A                                                   
+200 +A        B       A   A                                               
+    |        A       A AA                                                 
+    |     A                                                               
+    |    A             A   A      A  A                                    
+150 +               B          AA                                         
+    |                  A  A      A   A     A                              
+    |                                  A                                  
+    |                                                                     
+100 +                                A A      AA                          
+    |                                                                     
+    |                                            A                        
+    |                                                    A                
+ 50 +                                                                     
+    ++----------------+----------------+----------------+----------------+
+     0.1              0.2              0.3              0.4              0.5
+                                      pLDMC
+NOTE: 1 obs had missing values.
+
+
+        Plot of pHeight*pLDMC.  Legend: A = 1 obs, B = 2 obs, etc.        
+
+100 +                                                                     
+    |                                                                     
+    |                                                                     
+    |                  A                                                  
+ 80 +                                                                     
+    |                                                                     
+    |                                                                     
+    |                     A                                               
+ 60 +                                                                     
+    |                A                                                    
+    |                  A  A                                               
+    |                                          A                          
+ 40 + A      A   A  A  A  A                                               
+    |     B             A  A                  A  A                        
+    |AA  A          AAA                                  A                
+    |                 AA               B   A                              
+ 20 +                          A  A  A                                    
+    |         B                 A    B                                    
+    |     A AA                   A                                        
+    |      AA                                                             
+  0 +                                                                     
+    ++----------------+----------------+----------------+----------------+
+     0.1              0.2              0.3              0.4              0.5
+                                      pLDMC
+NOTE: 1 obs had missing values.
+
+
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     4
+
+                                                   The CORR Procedure
+
+                                        3  Variables:  pSLA     pLDMC    pHeight
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     pSLA            44   179.47085    57.93373        7897    57.84540   297.40838
+                     pLDMC           44     0.21372     0.07573     9.40372     0.10239     0.40581
+                     pHeight         45    30.41111    15.77011        1369     5.00000    87.00000
+
+
+                                           Pearson Correlation Coefficients
+                                              Prob > |r| under H0: Rho=0
+                                                Number of Observations
+
+                                                    pSLA         pLDMC       pHeight
+
+                                   pSLA          1.00000      -0.77248       0.14650
+                                                                <.0001        0.3427
+                                                      44            44            44
+
+                                   pLDMC        -0.77248       1.00000       0.06169
+                                                  <.0001                      0.6908
+                                                      44            44            44
+
+                                   pHeight       0.14650       0.06169       1.00000
+                                                  0.3427        0.6908
+                                                      44            44            45
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     5
+
+-------------------------------------------- Group=C3 Grass Native=Exotics ---------------------------------------------
+
+                                                  The MEANS Procedure
+
+                     Variable    N            Mean         Std Dev         Minimum         Maximum
+                     -----------------------------------------------------------------------------
+                     Plant       4      33.5000000       6.9522179      27.0000000      40.0000000
+                     _TYPE_      4       0.0000000       0.0000000       0.0000000       0.0000000
+                     _FREQ_      4       2.0000000       0.0000000       2.0000000       2.0000000
+                     pArea       4      13.5740000      13.5051423       1.6330000      27.9040000
+                     pWet        4       0.2608625       0.2163165       0.0476000       0.4837000
+                     pDry        4       0.0619875       0.0390833       0.0163500       0.0983000
+                     pPlant      4      33.5000000       6.9522179      27.0000000      40.0000000
+                     pHeight     4      53.7500000      26.5000000      30.0000000      87.0000000
+                     pLDMC       4       0.2923474       0.0965222       0.2032251       0.4058140
+                     pSLA        4     173.7536366     109.5039900      57.8453981     283.8657172
+                     -----------------------------------------------------------------------------
+
+
+-------------------------------------------- Group=C3 Grass Native=Natives ---------------------------------------------
+
+                     Variable    N            Mean         Std Dev         Minimum         Maximum
+                     -----------------------------------------------------------------------------
+                     Plant       6      27.8333333      13.9916642      16.0000000      49.0000000
+                     _TYPE_      6       0.0000000       0.0000000       0.0000000       0.0000000
+                     _FREQ_      6       2.0000000       0.0000000       2.0000000       2.0000000
+                     pArea       6       4.8959167       6.3415883       1.5745000      17.8055000
+                     pWet        6       0.1507333       0.1899234       0.0546500       0.5363000
+                     pDry        6       0.0504750       0.0670299       0.0162000       0.1863000
+                     pPlant      6      27.8333333      13.9916642      16.0000000      49.0000000
+                     pHeight     6      30.0833333       9.2109536      22.0000000      47.0000000
+                     pLDMC       6       0.3195575       0.0290091       0.2853532       0.3587769
+                     pSLA        6     102.8739768      21.3304277      73.7677131     133.0004125
+                     -----------------------------------------------------------------------------
+
+
+---------------------------------------------- Group=Forb Native=Exotics -----------------------------------------------
+
+                     Variable    N            Mean         Std Dev         Minimum         Maximum
+                     -----------------------------------------------------------------------------
+                     Plant       2      31.5000000       0.7071068      31.0000000      32.0000000
+                     _TYPE_      2       0.0000000       0.0000000       0.0000000       0.0000000
+                     _FREQ_      2       2.0000000       0.0000000       2.0000000       2.0000000
+                     pArea       2      14.2762500       5.4768956      10.4035000      18.1490000
+                     pWet        2       0.4241250       0.2228447       0.2665500       0.5817000
+                     pDry        2       0.0616000       0.0376181       0.0350000       0.0882000
+                     pPlant      2      31.5000000       0.7071068      31.0000000      32.0000000
+                     pHeight     2      14.5000000       3.5355339      12.0000000      17.0000000
+                     pLDMC       2       0.1415718       0.0142168       0.1315190       0.1516245
+                     pSLA        2     251.5896782      64.7974313     205.7709751     297.4083813
+                     -----------------------------------------------------------------------------
+
+
+---------------------------------------------- Group=Forb Native=Natives -----------------------------------------------
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     Plant       33      22.1818182      15.3733831       1.0000000      50.0000000
+                     _TYPE_      33       0.0000000       0.0000000       0.0000000       0.0000000
+                     _FREQ_      33       2.0000000       0.0000000       2.0000000       2.0000000
+                     pArea       32      21.4296094      27.9705566       0.7220000     128.4780000
+                     pWet        32       0.7204250       0.9857156       0.0155500       4.4618000
+                     pDry        32       0.1294188       0.1821494       0.0044500       0.8468500
+                     pPlant      33      22.1818182      15.3733831       1.0000000      50.0000000
+                     pHeight     33      28.6060606      13.2356984       5.0000000      54.0000000
+                     pLDMC       32       0.1885575       0.0543697       0.1023907       0.2907365
+                     pSLA        32     190.0399902      41.1780217     131.8429487     285.8169350
+                     ------------------------------------------------------------------------------
+
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     6
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                              WORK.NEW
+                                     Dependent Variable                     pHeight
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method          Containment
+
+                                                Class Level Information                                                 
+
+Class       Levels  Values                                                                                              
+--------  --------  ----------------------------------------------------------------------------------------------------
+Group            2  C3 Grass Forb                                                                                       
+Species         17  CarSp ComUmb ElePal ElyCan EryYuc FraVir LitCan PhaAru PoaPra SenPla SolGig SolRig TarOff TraBra    
+                    VicAme VioPra ZizAur                                                                                
+Native           2  Exotics Natives                                                                                     
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  9
+                                            Columns in Z                 68
+                                            Subjects                      1
+                                            Max Obs per Subject          45
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            45
+                                       Number of Observations Used            45
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     340.69758015            
+                                          1            1     296.48151698  0.00000023
+                                          2            1     296.48148225  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                            Covariance Parameter Estimates 
+
+                                            Cov Parm               Estimate
+                                            ---------------------  --------
+                                            Species(Group Native)    201.92
+                                            Residual                26.4195
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood        296.5
+                                           AIC (Smaller is Better)      300.5
+                                           AICC (Smaller is Better)     300.8
+                                           BIC (Smaller is Better)      304.9
+
+                                             Type 3 Tests of Fixed Effects            
+
+                                  Effect          Num DF    Den DF   F Value    Pr > F
+                                  ------------  --------  --------  --------  --------
+                                  Group                1        13      4.30    0.0585
+                                  Native               1        13      0.06    0.8047
+                                  Group*Native         1        13      3.17    0.0984
+
+                                                  Least Squares Means                           
+                                                  Effect=Group*Native                           
+
+                        Group*Native      Estimate  Standard Error        DF   t Value  Pr > |t|
+                        ----------------  --------  --------------  --------  --------  --------
+                        C3 Grass Exotics   53.7500         10.3713        13      5.18    0.0002
+                        C3 Grass Natives   33.0523          8.5207        13      3.88    0.0019
+                        Forb Exotics       14.5000         14.6672        13      0.99    0.3409
+                        Forb Natives       30.0574          4.4058        13      6.82    <.0001
+
+                                                 Tests of Effect Slices             
+                                          Effect=Group*Native Sliced by Group       
+
+                                    Group       Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    C3 Grass         1        13      2.38    0.1471
+                                    Forb             1        13      1.03    0.3282
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     7
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                              WORK.NEW
+                                     Dependent Variable                       pLDMC
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method          Containment
+
+                                                Class Level Information                                                 
+
+Class       Levels  Values                                                                                              
+--------  --------  ----------------------------------------------------------------------------------------------------
+Group            2  C3 Grass Forb                                                                                       
+Species         17  CarSp ComUmb ElePal ElyCan EryYuc FraVir LitCan PhaAru PoaPra SenPla SolGig SolRig TarOff TraBra    
+                    VicAme VioPra ZizAur                                                                                
+Native           2  Exotics Natives                                                                                     
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  9
+                                            Columns in Z                 68
+                                            Subjects                      1
+                                            Max Obs per Subject          44
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            45
+                                       Number of Observations Used            44
+                                       Number of Observations Not Used         1
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1    -110.20298806            
+                                          1            1    -159.70852438  0.00479591
+                                          2            1    -160.13856653  0.00022900
+                                          3            1    -160.15755366  0.00000071
+                                          4            1    -160.15761076  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                            Covariance Parameter Estimates 
+
+                                            Cov Parm               Estimate
+                                            ---------------------  --------
+                                            Species(Group Native)  0.003275
+                                            Residual               0.000308
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood       -160.2
+                                           AIC (Smaller is Better)     -156.2
+                                           AICC (Smaller is Better)    -155.8
+                                           BIC (Smaller is Better)     -151.7
+
+                                             Type 3 Tests of Fixed Effects            
+
+                                  Effect          Num DF    Den DF   F Value    Pr > F
+                                  ------------  --------  --------  --------  --------
+                                  Group                1        13     12.30    0.0039
+                                  Native               1        13      0.99    0.3374
+                                  Group*Native         1        13      0.04    0.8425
+
+                                                  Least Squares Means                       
+                                                      Effect=Group                          
+
+                            Group     Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            C3 Grass    0.3085         0.02678        13     11.52    <.0001
+                            Forb        0.1659         0.03057        13      5.43    0.0001
+
+                                           Differences of Least Squares Means                                
+                                                      Effect=Group                                           
+
+           Group     _Group    Estimate  Standard Error        DF   t Value  Pr > |t|  Adjustment       Adj P
+           --------  --------  --------  --------------  --------  --------  --------  ------------  --------
+           C3 Grass  Forb        0.1425         0.04064        13      3.51    0.0039  Tukey-Kramer    0.0039
+
+                                                  Least Squares Means                           
+                                                  Effect=Group*Native                           
+
+                        Group*Native      Estimate  Standard Error        DF   t Value  Pr > |t|
+                        ----------------  --------  --------------  --------  --------  --------
+                        C3 Grass Exotics    0.2923         0.04141        13      7.06    <.0001
+                        C3 Grass Natives    0.3246         0.03396        13      9.56    <.0001
+                        Forb Exotics        0.1416         0.05856        13      2.42    0.0310
+                        Forb Natives        0.1903         0.01761        13     10.80    <.0001
+
+                                                 Tests of Effect Slices             
+                                          Effect=Group*Native Sliced by Group       
+
+                                    Group       Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    C3 Grass         1        13      0.36    0.5575
+                                    Forb             1        13      0.63    0.4399
+
+                                                   The Jenner System              15:20 Thursday, December 3, 2026     8
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                              WORK.NEW
+                                     Dependent Variable                        pSLA
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method            Model-Based
+                                     Degrees of Freedom Method          Containment
+
+                                                Class Level Information                                                 
+
+Class       Levels  Values                                                                                              
+--------  --------  ----------------------------------------------------------------------------------------------------
+Group            2  C3 Grass Forb                                                                                       
+Species         17  CarSp ComUmb ElePal ElyCan EryYuc FraVir LitCan PhaAru PoaPra SenPla SolGig SolRig TarOff TraBra    
+                    VicAme VioPra ZizAur                                                                                
+Native           2  Exotics Natives                                                                                     
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         2
+                                            Columns in X                  9
+                                            Columns in Z                 68
+                                            Subjects                      1
+                                            Max Obs per Subject          44
+
+                                                Number of Observations          
+
+                                       Number of Observations Read            45
+                                       Number of Observations Used            44
+                                       Number of Observations Not Used         1
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     431.76698185            
+                                          1            1     410.46530714  0.00067182
+                                          2            1     410.31688908  0.00001094
+                                          3            1     410.31461860  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                            Covariance Parameter Estimates 
+
+                                            Cov Parm               Estimate
+                                            ---------------------  --------
+                                            Species(Group Native)   2151.27
+                                            Residual                 696.46
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood        410.3
+                                           AIC (Smaller is Better)      414.3
+                                           AICC (Smaller is Better)     414.6
+                                           BIC (Smaller is Better)      418.8
+
+                                             Type 3 Tests of Fixed Effects            
+
+                                  Effect          Num DF    Den DF   F Value    Pr > F
+                                  ------------  --------  --------  --------  --------
+                                  Group                1        13      5.27    0.0389
+                                  Native               1        13      3.79    0.0734
+                                  Group*Native         1        13      0.00    0.9567
+
+                                                  Least Squares Means                           
+                                                  Effect=Group*Native                           
+
+                        Group*Native      Estimate  Standard Error        DF   t Value  Pr > |t|
+                        ----------------  --------  --------------  --------  --------  --------
+                        C3 Grass Exotics    173.75         35.3518        13      4.91    0.0003
+                        C3 Grass Natives    104.19         29.2253        13      3.57    0.0035
+                        Forb Exotics        251.59         49.9950        13      5.03    0.0002
+                        Forb Natives        185.87         14.9338        13     12.45    <.0001
+
+                                                 Tests of Effect Slices             
+                                          Effect=Group*Native Sliced by Group       
+
+                                    Group       Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    C3 Grass         1        13      2.30    0.1533
+                                    Forb             1        13      1.59    0.2300
