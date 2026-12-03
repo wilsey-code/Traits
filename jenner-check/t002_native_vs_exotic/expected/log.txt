@@ -1,0 +1,145 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data one;
+4          input Group$ Native$ Leaf 	SpeciesFull$ Species$	Area	Wet Dry Plant	Height LDMC	SLA;
+5          if Group = 'ForbM' then Group = 'Forb';
+6          if Group = 'Woody' then delete;
+7          if Group = 'Fhemi' then Group = 'Forb';
+8          if Group = 'FHemi' then Group = 'Forb';
+9          if Group = 'Spore' then delete;
+10         if Group = 'GC4' then delete;
+11         if Group = 'Leg' then Group = 'Legume';
+12         If Group = 'GC3' then Group = 'C3 Grass';
+13         if Native = 'Nat' then Native = 'Natives';
+14         if Native = 'Ex' then Native = 'Exotics';
+15         datalines;
+1345       ;
+NOTE: DATA WORK.ONE
+
+NOTE: Processing inline DATALINES (1329 lines)
+
+NOTE: The data set WORK.ONE has 90 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1346       proc print;
+1347
+1348       proc sort; by Group Native Species Plant;
+NOTE: PROC PRINT data=WORK.ONE
+
+NOTE: PROC PRINT completed: 90 observations printed, 12 variables
+
+NOTE: There were 90 observations read from the data set WORK.ONE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1349
+1350
+1351       proc means mean noprint; by Group Native Species Plant; var Area	Wet Dry Plant	Height LDMC	SLA;
+NOTE: PROC SORT data=WORK.ONE
+
+NOTE: There were 90 observations read from the data set WORK.ONE.
+NOTE: The data set WORK.ONE has 90 observations and 12 variables.
+NOTE: PROC SORT statement used.
+1352       output out=new mean=pArea pWet pDry pPlant pHeight pLDMC pSLA;
+1353
+1354       proc print;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.NEW has 45 observations and 13 variables.
+NOTE: PROC MEANS statement used.
+1355
+1356       proc plot data=new; plot pSLA*pLDMC;
+NOTE: PROC PRINT data=WORK.NEW
+
+NOTE: PROC PRINT completed: 45 observations printed, 13 variables
+
+NOTE: There were 45 observations read from the data set WORK.NEW.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1357       plot pHeight*pLDMC;
+1358
+1359       proc corr; var pSLA pLDMC pHeight;
+NOTE: PROC PLOT data=WORK.NEW
+
+NOTE: PROC PLOT produced 2 plot(s) from 45 observations.
+1360
+1361       proc sort; by group;
+NOTE: PROC CORR data=WORK.NEW
+
+1362
+1363       proc means data=new; by group native;
+NOTE: PROC SORT data=WORK.NEW
+
+NOTE: There were 45 observations read from the data set WORK.NEW.
+NOTE: The data set WORK.NEW has 45 observations and 13 variables.
+NOTE: PROC SORT statement used.
+1364
+1365       proc mixed; class group species native;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+1366       model pHeight = group native group*native;
+1367       random species(group*native);
+1368       lsmeans native*group /slice = group;
+1369
+1370
+1371       proc mixed; class group species native;
+NOTE: PROC MIXED data=WORK.NEW
+
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot.svg
+NOTE: PROC MIXED ODS Graphics generated.
+1372       model pLDMC = group native group*native ;
+1373       random species(group*native);
+1374       lsmeans group / adjust=Tukey;
+1375       lsmeans native*group /slice = group;
+1376
+1377       proc mixed; class group species native;
+NOTE: PROC MIXED data=WORK.NEW
+
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted1.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel1.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order1.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot1.svg
+NOTE: PROC MIXED ODS Graphics generated.
+1378       model pSLA = group native group*native ;
+1379       random species(group*native);
+1380       lsmeans native*group /slice = group;
+1381
+1382
+1383       proc sgplot data=new;
+NOTE: PROC MIXED data=WORK.NEW
+
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted2.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel2.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order2.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot2.svg
+NOTE: PROC MIXED ODS Graphics generated.
+1384          vbox pHeight / lineattrs=(thickness=2) boxwidth=0.9 nofill category=group group=native nooutliers;
+1385          yaxis label='Height (cm)' max=160;
+1386          xaxis label="Functional Group";
+1387
+1388       proc sgplot data=new;
+NOTE: PROC SGPLOT data=WORK.NEW
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+1389          vbox pLDMC / lineattrs=(thickness=2) boxwidth=0.9 nofill category=group group=native nooutliers;
+1390          yaxis label='Leaf Dry Matter content';
+1391          xaxis label="Functional Group";
+1392          keylegend  / border location=inside position = topright title="Status";
+1393
+1394          proc sgplot data=new;
+NOTE: PROC SGPLOT data=WORK.NEW
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+1395          vbox pSLA / lineattrs=(thickness=2) boxwidth=0.9 nofill category=group group=native nooutliers;
+1396          yaxis label='Specific Leaf Area' max=500;
+1397          xaxis label="Functional Group";
+1398
+1399       run;
+NOTE: PROC SGPLOT data=WORK.NEW
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg

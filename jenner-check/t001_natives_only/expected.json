@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-03T15:21:12.049975Z",
+  "_captured_run_id": "r_58d15cb3bcdf4fc8ad53fe10ac0eeb07",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SORT data=WORK.NEW",
+    "NOTE: PROC CORR data=WORK.NEW",
+    "NOTE: PROC MIXED data=WORK.NEW"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
